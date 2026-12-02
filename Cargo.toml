@@ -15,7 +15,7 @@ homepage = "https://github.com/mikelodder7/bls12_381_plus"
 license = "MIT OR Apache-2.0"
 name = "bls12_381_plus"
 repository = "https://github.com/mikelodder7/bls12_381_plus"
-version = "0.10.0"
+version = "0.10.1"
 edition = "2024"
 rust-version = "1.87"
 
@@ -107,7 +107,7 @@ version = "0.14.0"
 default-features = false
 
 [dependencies.elliptic-curve-tools]
-version = "0.3.0"
+version = "0.4.0"
 default-features = false
 features = ["legacy"]
 optional = true
